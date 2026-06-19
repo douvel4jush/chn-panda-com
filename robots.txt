@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://douvel4jush.github.io/chn-panda-com/sitemap.xml
